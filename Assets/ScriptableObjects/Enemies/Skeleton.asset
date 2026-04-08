@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6316a3491dfe55747b1d85b8c100b5d1, type: 3}
+  m_Name: Skeleton
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyId: skeleton
+  enemyName: Skeleton
+  maxHP: 38
+  rarity: 1
+  behaviorSequence:
+  - actionType: 0
+    baseValue: 1
+    diceEntries:
+    - diceType: 6
+      resultMultiplier: 1
+    hitCount: 1
+    specialEffect: 0
+  - actionType: 0
+    baseValue: 0
+    diceEntries:
+    - diceType: 6
+      resultMultiplier: 1
+    - diceType: 4
+      resultMultiplier: 1
+    hitCount: 1
+    specialEffect: 0
+  - actionType: 1
+    baseValue: 1
+    diceEntries:
+    - diceType: 6
+      resultMultiplier: 1
+    hitCount: 1
+    specialEffect: 0
+  passiveAbility: 2
+  passiveValue: 2
+  hasPhaseTwo: 0
+  phaseTwoHPThreshold: 0.5
+  phaseTwoActions: []
+  phaseTwoPassive: 0
+  phaseTwoPassiveValue: 0

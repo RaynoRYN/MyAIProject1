@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44c9b12ad0b88d7438e972dfdca8e940, type: 3}
+  m_Name: CrushingStrike
+  m_EditorClassIdentifier: Assembly-CSharp::CardSO
+  cardId: crushing_strike
+  cardName: CrushingStrike
+  cardType: 0
+  rarity: 2
+  formulaType: 2
+  energyCost: 3
+  baseValue: 3
+  diceEntries:
+  - diceType: 20
+    resultMultiplier: 1
+  hitCount: 1
+  targetType: 0
+  effectType: 0
+  effectValue: 0
+  grantedStatusEffect: 0
+  maxAffixSlots: 1
+  hasFloorBonus: 1
+  floorBonusType: 4
+  floorBonusValue: 3
+  description: to be filled.

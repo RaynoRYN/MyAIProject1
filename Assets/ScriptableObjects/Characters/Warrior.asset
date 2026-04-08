@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef29ddffe5121c4480a6707c2ac528d, type: 3}
+  m_Name: Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSO
+  characterId: warrior
+  characterName: Warrior
+  maxHP: 80
+  baseEnergy: 4
+  handSize: 5
+  startingDeck:
+  - card: {fileID: 11400000, guid: c323627e57883d54ebba6adb9d5460e9, type: 2}
+    count: 4
+  - card: {fileID: 11400000, guid: f1d6cf5838bd4274da7411d6e42ec48c, type: 2}
+    count: 3
+  - card: {fileID: 11400000, guid: 316acac7d846ebc469abe75cce4f7f28, type: 2}
+    count: 0
+  - card: {fileID: 11400000, guid: 8bd0dc187914f12469c34c11ee812920, type: 2}
+    count: 0
+  - card: {fileID: 11400000, guid: 461abb4f77c9fa04abf63c1db86a67fe, type: 2}
+    count: 0
+  cardPool:
+  - {fileID: 11400000, guid: 36a5206f25dcb8b4faf50802c23da36b, type: 2}
+  - {fileID: 11400000, guid: aa19e388ed12a7846bcd140f74aa7c07, type: 2}
+  passiveName: Tenacity
+  passiveDescription: Reduce the first damage taken each turn by 2.
+  activeName: War Cry
+  activeDescription: All attack dice results +3 this turn.
+  activeCooldown: 3

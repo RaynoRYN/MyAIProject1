@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6316a3491dfe55747b1d85b8c100b5d1, type: 3}
+  m_Name: DiceLord
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySO
+  enemyId: dice_lord
+  enemyName: DiceLord
+  maxHP: 180
+  rarity: 0
+  behaviorSequence:
+  - actionType: 0
+    baseValue: 2
+    diceEntries:
+    - diceType: 8
+      resultMultiplier: 1
+    - diceType: 8
+      resultMultiplier: 1
+    hitCount: 1
+    specialEffect: 0
+  - actionType: 1
+    baseValue: 3
+    diceEntries:
+    - diceType: 10
+      resultMultiplier: 1
+    hitCount: 1
+    specialEffect: 0
+  - actionType: 3
+    baseValue: 0
+    diceEntries: []
+    hitCount: 0
+    specialEffect: 1
+  passiveAbility: 0
+  passiveValue: 0
+  hasPhaseTwo: 1
+  phaseTwoHPThreshold: 0.5
+  phaseTwoActions:
+  - actionType: 0
+    baseValue: 0
+    diceEntries:
+    - diceType: 12
+      resultMultiplier: 1
+    - diceType: 12
+      resultMultiplier: 1
+    hitCount: 2
+    specialEffect: 0
+  - actionType: 1
+    baseValue: 0
+    diceEntries:
+    - diceType: 12
+      resultMultiplier: 1
+    hitCount: 0
+    specialEffect: 0
+  - actionType: 3
+    baseValue: 0
+    diceEntries: []
+    hitCount: 0
+    specialEffect: 3
+  phaseTwoPassive: 0
+  phaseTwoPassiveValue: 0
